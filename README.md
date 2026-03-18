@@ -122,6 +122,17 @@ See [variables.tf](variables.tf) for all available inputs.
 
 See [outputs.tf](outputs.tf) for all available outputs.
 
+## Security Scanning
+
+Scan resources deployed by this module for security misconfigurations:
+
+```bash
+pip install cloud-audit
+cloud-audit scan
+```
+
+[cloud-audit](https://github.com/gebalamariusz/cloud-audit) checks your AWS account and generates copy-paste remediation for every finding.
+
 ## License
 
 MIT Licensed. See [LICENSE](LICENSE) for full details.
